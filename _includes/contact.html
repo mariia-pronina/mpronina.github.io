@@ -4,11 +4,11 @@
     {% for contact in site.data.settings.contacts %}
     <div class="row g-5 mb-5">
       <div class="col-md-6">
-        <h4>{{ Mariia Pronina }}</h4>
-        <p>{{ Dr.}} | {{ Department of Catalan Philology and General Linguistics }}</p>
-        <p>{{ The University of the Balearic Islands }} | {{ Carretera Valldemossa, km. 7,5 – 07122, Palma (Mallorca-Balearic Islands) }}</p>
-        <p>Email: {{ mariia.pronina@uib.cat }}</p>
-        <p>Office: {{ Despatx AB 04, Edifici Ramon Llull }}</p>
+        <h4>{{ name }}</h4>
+        <p>{{ Dr.}} | {{ department }}</p>
+        <p>{{ university}} | {{ institution_address) }}</p>
+        <p>Email: {{ email }}</p>
+        <p>Office: {{ office }}</p>
       </div>
       <div class="col-md-6">
         <img src="{{ site.github.url }}/{{ contact.image }}" alt="Contact" width="100%">
