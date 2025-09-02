@@ -16,10 +16,9 @@ courses:
 - {name: 'Stellar Structures', url: 'stellar-structures'}
 
 social:
-- {icon: 'github', link: 'https://github.com/LeNPaul'}
-- {icon: 'twitter', link: 'https://twitter.com/paululele'}
-- {icon: 'instagram', link: 'https://instagram.com/paululele'}
-- {icon: 'linkedin', link: 'https://linkedin.com/in/lenpaul'}
+- {icon: 'ResearchGate', link: 'https://www.researchgate.net/profile/Mariia-Pronina'}
+- {icon: 'Google Scholar', link: 'https://scholar.google.com/citations?user=rxWD3jUAAAAJ'}
+- {icon: 'ORCID', link: 'https://orcid.org/0000-0001-8795-2984'}
 
 contacts:
 - {name: 'Dr. Mariia Pronina',  department: 'Catalan Philology and General Linguistics', university: 'The University of the Balearic Islands', institution_address: 'Carretera Valldemossa, km. 7,5 – 07122
