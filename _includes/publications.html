@@ -1,23 +1,13 @@
 <div class="row g-5 mb-5">
   <div>
-    <h3 class="fw-bold border-bottom pb-3 mb-5">Contact</h3>
+    <h3 class="fw-bold border-bottom pb-3 mb-5">Publications</h3>
     {% for contact in site.data.publications.journals %}
     <div class="row g-5 mb-5">
       <div class="col-md-6">
-        <h4>{{ contact.name }}</h4>
-        <p>{{ contact.title}} {{ contact.department }}</p>
-        <p>{{ contact.university}} 
-        <p>{{ contact.institution_address) }}</p>
-        <p>Email: {{ contact.email }}</p>
-        <p>Office: {{ contact.office }}</p>
-        </p> </p>
-        Contact me to start a collaboration /<br/>
-        to get a copy of any publication /<br/>
-        or just to say hello
-      </div>
-      <div class="col-md-6">
-        <img src="{{ site.github.url }}/{{ contact.image }}" alt="Contact" width="60%">
-      </div>
+        <h4> Journals </h4>
+       {% for item in site.data.publications.journals %}
+{{ item.name }}
+{% endfor %}
     </div>
     {% endfor %}
   </div>
