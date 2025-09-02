@@ -1,1 +1,4 @@
-
+---
+layout: teaching
+title: "Teaching"
+---
